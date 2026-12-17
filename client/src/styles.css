@@ -991,3 +991,46 @@ html[data-theme="light"] .header .nav-item:hover,html[data-theme="light"] .heade
 @media(max-width:760px){.footer-grid>div:first-child{min-height:266px!important}}
 @media(max-width:520px){.footer-grid>div:first-child{min-height:0!important}}
 
+/* Phone header: keep the company mark in its own fixed badge and the menu controls beside it. */
+@media(max-width:760px){
+  .header{
+    position:fixed!important;top:calc(env(safe-area-inset-top,0px) + 10px)!important;left:12px!important;right:12px!important;
+    width:auto!important;max-width:none!important;height:64px!important;margin:0!important;padding:0!important;
+    overflow:visible!important;border:0!important;border-radius:0!important;background:transparent!important;
+    box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important
+  }
+  .header .nav{position:relative!important;width:100%!important;height:64px!important;min-height:64px!important;padding:0!important;gap:8px!important;justify-content:flex-end!important}
+  .header .brand{
+    position:absolute!important;left:0!important;top:0!important;width:96px!important;height:64px!important;min-width:0!important;min-height:64px!important;flex:0 0 96px!important;
+    margin:0!important;padding:4px!important;display:flex!important;align-items:center!important;justify-content:center!important;
+    border:1px solid rgba(16,43,67,.14)!important;border-radius:19px!important;background:rgba(249,252,254,.96)!important;
+    box-shadow:0 10px 26px rgba(12,42,62,.16),inset 0 1px rgba(255,255,255,.9)!important;backdrop-filter:blur(18px)!important
+  }
+  .header .frt-logo{width:86px!important;height:58px!important;flex:0 0 86px!important;margin:0!important;border-radius:13px!important}
+  .header .theme-toggle{position:static!important;order:3!important;flex:0 0 42px!important;width:42px!important;height:42px!important;margin:0 0 0 auto!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border:1px solid rgba(220,239,250,.2)!important;border-radius:50%!important;background:rgba(5,24,41,.94)!important;color:#f4f9fc!important;box-shadow:0 8px 22px rgba(4,20,34,.18)!important}
+  .header .mobile-toggle{position:static!important;order:4!important;flex:0 0 42px!important;width:42px!important;height:42px!important;margin:0!important;border:1px solid rgba(220,239,250,.2)!important;border-radius:50%!important;background:rgba(5,24,41,.96)!important;color:#f4f9fc!important;box-shadow:0 8px 22px rgba(4,20,34,.18)!important}
+  .header .nav-links{top:calc(100% + 8px)!important;left:0!important;right:0!important;width:100%!important;max-height:calc(100dvh - 100px)!important;overflow-y:auto!important;border-radius:20px!important}
+  .frt-app main{padding-top:84px!important}
+  .contact-layout{grid-template-columns:minmax(0,1fr)!important;gap:20px!important;align-items:stretch!important}
+  .contact-info,.inquiry-form{width:100%!important;min-width:0!important}
+  .contact-info h2{font-size:clamp(24px,6.5vw,32px)!important;line-height:1.18!important;letter-spacing:-.04em!important}
+  .contact-line{min-width:0!important;gap:12px!important;padding:14px!important}
+  .contact-line>div{min-width:0!important}
+  .contact-line strong{overflow-wrap:anywhere!important}
+  .inquiry-form input,.inquiry-form textarea,.inquiry-form select{width:100%!important;min-width:0!important;max-width:100%!important}
+  .submit-btn{max-width:100%!important}
+}
+@media(max-width:520px){
+  .header{left:10px!important;right:10px!important}
+  .header .brand{width:90px!important;min-height:64px!important;flex-basis:90px!important}
+  .header .frt-logo{width:80px!important;height:54px!important;flex-basis:80px!important}
+  .frt-app main{padding-top:80px!important}
+  .fleet-facts{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+  .fleet-facts>div{grid-template-columns:42px minmax(0,1fr)!important;column-gap:10px!important;padding:13px 15px!important}
+  .fleet-fact-icon{width:38px!important;height:38px!important}
+  .fleet-facts>div>strong{font-size:16px!important;overflow-wrap:anywhere!important}
+  .fleet-facts>div>span:last-child{font-size:11px!important}
+  .footer-grid{grid-template-columns:minmax(0,1fr)!important}
+  .footer-grid>div:first-child,.footer-grid>div:not(.footer-cta),.footer-cta{grid-column:1!important}
+}
+
