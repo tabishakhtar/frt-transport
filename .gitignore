@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+
+# Build and test output
+dist/
+build/
+coverage/
+
+# System files
+.DS_Store
+*.log
+
+# Editor settings (keep recommended extensions)
+.vscode/*
+!.vscode/extensions.json
+
+# Shell-generated PowerShell cache found in the project root
+/Microsoft/
